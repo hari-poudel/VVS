@@ -271,3 +271,20 @@ This project was developed for academic and educational purposes.
 **Vehicle Verification System (VVS)**
 
 *Using technology to simplify vehicle verification and support digital traffic services.*
+
+*project photos**
+License add page
+<img width="1046" height="424" alt="image" src="https://github.com/user-attachments/assets/971a6e10-9b6a-476b-81c3-f88b2781d7a3" />
+
+Blue Book Add page
+<img width="1050" height="462" alt="image" src="https://github.com/user-attachments/assets/f84985e8-cb3c-45b6-b191-1502f1ea51fc" />
+
+User view page
+<img width="975" height="478" alt="image" src="https://github.com/user-attachments/assets/b206daa3-6d3e-4bf6-b4e6-5be7ab73de3e" />
+
+Number plate Scanning Pages and with success  response
+<img width="549" height="253" alt="image" src="https://github.com/user-attachments/assets/56c6af7a-a17e-4fc8-9cac-09f2fd659c34" />
+<img width="620" height="382" alt="image" src="https://github.com/user-attachments/assets/eb53aea0-9ef6-410d-9ca1-75fab70a9bbc" />
+
+Number plate Scanning Pages and with success and failure response
+<img width="677" height="419" alt="image" src="https://github.com/user-attachments/assets/1a39e945-a0b7-47b2-be23-8eae7f2f6287" />
