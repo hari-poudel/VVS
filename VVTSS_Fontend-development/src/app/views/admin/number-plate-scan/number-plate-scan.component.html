@@ -1,0 +1,63 @@
+<c-card class="p-4">
+  <form cForm [formGroup]="uploadForm" (ngSubmit)="processScanImage()" 
+  enctype="multipart/form-data">
+    <c-col [md]="6">
+      <label cLabel for="numberplate">Select Image Of Number Plate</label>
+      <input class="text-center" cFormControl id="numberplate" name="scanImage" formControlName="scanImage"
+             type="file" placeholder="choose" (change)="onFileChange($event)"/>
+    </c-col>
+      <c-col class="text-center mt-5 ">
+    <label cLabel for="idd">Selected Image show</label>
+    <div class="selected-image text-center">
+    <img class="displayed-image" [src]="selectedImageSrc" alt=""/>
+  </div>
+  </c-col>
+  <c-col class="mt-3 mr-4" align="end">
+    <button cButton color="primary" type="submit">Process</button>
+  </c-col>
+</form>
+</c-card>
+
+<!-- show only Ocr text and some random messgae -->
+
+<c-modal #staticBackdropModal backdrop="static" size="lg" id="staticBackdropModal" alignment="center"
+ [visible]="isOnlyOcrTextModalVisible" (visibleChange)="handleOnlyOcrModal($event)" >
+  <c-modal-header>
+    <h5 cModalTitle>OCR Scanner</h5>
+    <button [cModalToggle]="staticBackdropModal.id" cButtonClose></button>
+  </c-modal-header>
+  <c-modal-body>
+    <c-card class="numertPLateWidth">
+      <p class="ocr">Scan Number Plate (OCR)</p>
+     <h3 class="boldNumber text-center">{{ocrText}}</h3>
+     <p class="txt">Info : "The user associated with the provided number plate is either
+       not registered in the system or does not exist."</p>
+    </c-card>
+  </c-modal-body>
+  <c-modal-footer>
+    <button [cModalToggle]="staticBackdropModal.id" cButton color="secondary">
+      Close
+    </button>
+  </c-modal-footer>
+</c-modal>
+
+<!-- <button [cModalToggle]="staticBackdropModalopen.id" cButton>open</button>
+
+<c-modal alignment="center" #staticBackdropModalopen backdrop="static" size="lg" id="staticBackdropModal">
+  <c-modal-header>
+    <h5 cModalTitle>OCR Scanner</h5>
+    <button [cModalToggle]="staticBackdropModal.id" cButtonClose></button>
+  </c-modal-header>
+  <c-modal-body>
+    <c-card class="numertPLateWidth">
+      <p class="ocr">Scan Number Plate (OCR)</p>
+     <h3 class="boldNumber text-center">PRp-J-33-12</h3>
+     <p class="txt">Lorem ipsum dolor sit amet cona quidem quasi velit illum. Nisi, quo fugit.</p>
+    </c-card>
+  </c-modal-body>
+  <c-modal-footer>
+    <button [cModalToggle]="staticBackdropModal.id" cButton color="secondary">
+      Close
+    </button>
+  </c-modal-footer>
+</c-modal> -->

@@ -1,0 +1,81 @@
+<c-card class="p-4">
+  <c-card-header class="text-center">
+    <h3>User's Details based on input number plate</h3>
+  </c-card-header>
+
+  <c-card-body>
+    <c-row class="">
+      <c-col class="mt-3">
+        <img class="image" [src]="userProfile" alt="user profile">
+      </c-col>
+
+      <c-col class="detali">
+        <c-row class="mb-3">
+          <label cLabel="col" class="col-sm-2" for="name">
+            Name:
+          </label>
+          <c-col [sm]="8">
+            <input cFormControl id="name" type="text" formControlName="name" readonly
+                   [value]="userDataDetail.name"/>
+          </c-col>
+        </c-row>
+        <c-row class="mb-3">
+          <label cLabel="col" class="col-sm-2" for="contact">
+            Contact:
+          </label>
+          <c-col [sm]="8">
+            <input cFormControl id="contact" type="text" readonly [value]="userDataDetail.contact"/>
+          </c-col>
+        </c-row>
+
+        <c-row class="mb-3">
+          <label cLabel="col" class="col-sm-2" for="email">
+            Email:
+          </label>
+          <c-col [sm]="8">
+            <input cFormControl id="email" type="text" formControlName="email"
+                   [value]="userDataDetail.email"/>
+          </c-col>
+        </c-row>
+
+        <c-row class="mb-3">
+          <label cLabel="col" class="col-sm-2" for="address">
+            Address:
+          </label>
+          <c-col [sm]="8">
+            <input cFormControl id="address" type="text" formControlName="address"
+                   [value]="userDataDetail.address"/>
+          </c-col>
+        </c-row>
+
+        <c-row class="mb-3">
+          <label cLabel="col" class="col-sm-2" for="ocrtext">
+            OCR Text:
+          </label>
+          <c-col [sm]="8">
+            <input cFormControl id="ocrtext" type="text" formControlName="ocrtext"
+            [value]="userDataDetail.ocrText" />
+          </c-col>
+        </c-row>
+      </c-col>
+    </c-row>
+  </c-card-body>
+
+  <c-card-footer>
+    <h3 style="font-weight: bold;">
+      Vehicle Related Information:
+    </h3>
+    <!-- <h2>Check Status
+      <mat-icon fontIcon="check-circle"></mat-icon>
+    </h2>
+    <svg cIcon name="cilcheckcircle" size="xl" title=""></svg> -->
+
+    <h4 *ngFor="let item of vehicleRelatedData">{{ item }}</h4>
+
+  </c-card-footer>
+  <c-row class="" align="end">
+    <c-card-body>
+      <button class="btn" color="success" cButton (click)="backToHomePage()">Back</button>
+    </c-card-body>
+  </c-row>
+</c-card>
